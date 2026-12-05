@@ -1,6 +1,6 @@
-"""Good/bad handwriting from motion. No writer names used.
-Train:    python writing_model.py train dataset
-Predict:  python writing_model.py predict path/to/file.csv
+﻿"""Good/bad handwriting from motion. No writer names used.
+Train:    python train_model.py train dataset
+Predict:  python train_model.py predict path/to/file.csv
 Needs:    pip install pandas numpy scikit-learn joblib
 """
 import sys
