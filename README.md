@@ -42,7 +42,4 @@ python train_model.py predict path/to/file.csv   # classify one recording
 python evaluate.py dataset                       # create the figures in results/
 ```
 
-## Future work
-- Collect more balanced good and bad samples, using the same words and phrases.
-- Define written labeling criteria.
-- Test sequence models (for example a 1D CNN) once the data is balanced.
+
